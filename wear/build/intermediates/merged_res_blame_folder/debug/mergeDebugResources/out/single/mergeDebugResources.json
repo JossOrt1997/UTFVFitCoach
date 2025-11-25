@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "com.example.utfvfitcoach.wear-debug-29:/drawable_ic_steps.xml.flat",
+        "source": "com.example.utfvfitcoach.wear-main-31:/drawable/ic_steps.xml"
+    },
+    {
+        "merged": "com.example.utfvfitcoach.wear-debug-29:/drawable_ic_heart.xml.flat",
+        "source": "com.example.utfvfitcoach.wear-main-31:/drawable/ic_heart.xml"
+    },
+    {
+        "merged": "com.example.utfvfitcoach.wear-debug-29:/layout_activity_session.xml.flat",
+        "source": "com.example.utfvfitcoach.wear-main-31:/layout/activity_session.xml"
+    },
+    {
+        "merged": "com.example.utfvfitcoach.wear-debug-29:/drawable_ic_profile.xml.flat",
+        "source": "com.example.utfvfitcoach.wear-main-31:/drawable/ic_profile.xml"
+    },
+    {
+        "merged": "com.example.utfvfitcoach.wear-debug-29:/layout_activity_profile.xml.flat",
+        "source": "com.example.utfvfitcoach.wear-main-31:/layout/activity_profile.xml"
+    },
+    {
+        "merged": "com.example.utfvfitcoach.wear-debug-29:/drawable_round_btn.xml.flat",
+        "source": "com.example.utfvfitcoach.wear-main-31:/drawable/round_btn.xml"
+    },
+    {
+        "merged": "com.example.utfvfitcoach.wear-debug-29:/anim_pulse.xml.flat",
+        "source": "com.example.utfvfitcoach.wear-main-31:/anim/pulse.xml"
+    },
+    {
+        "merged": "com.example.utfvfitcoach.wear-debug-29:/anim_fade.xml.flat",
+        "source": "com.example.utfvfitcoach.wear-main-31:/anim/fade.xml"
+    },
+    {
+        "merged": "com.example.utfvfitcoach.wear-debug-29:/anim_float_up.xml.flat",
+        "source": "com.example.utfvfitcoach.wear-main-31:/anim/float_up.xml"
+    },
+    {
+        "merged": "com.example.utfvfitcoach.wear-debug-29:/layout_activity_summary.xml.flat",
+        "source": "com.example.utfvfitcoach.wear-main-31:/layout/activity_summary.xml"
+    },
+    {
+        "merged": "com.example.utfvfitcoach.wear-debug-29:/layout_activity_main.xml.flat",
+        "source": "com.example.utfvfitcoach.wear-main-31:/layout/activity_main.xml"
+    }
+]
